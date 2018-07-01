@@ -15,9 +15,9 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ***
 
 ### STEP 1 – Create Virtual Environment for Chatbot
-1. Create a folder “CommentSentimentBot” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot`***
+1. Create a folder “CommentSentimentBot2” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot2`***
 
-2. After you are at “C:\CommentSentimentBot”, use the following command to create a virtual environment: ***`virtualenv CommentSentimentBot`***
+2. After you are at “C:\CommentSentimentBot2”, use the following command to create a virtual environment: ***`virtualenv CommentSentimentBot2`***
 
 3. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern. ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
 
@@ -61,7 +61,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 
 2. NOTE: For (1), if you use a Mac machine, use "export" instead of "set".  So in this case you use: ***`export SLACK_BOT_TOKEN=________________________`***
 
-3. Download **CommentSentBot.py** from this GitHub (at https://github.com/dennisypan/Sentiment-Detection-Bot) to “C:\CommentSentimentBot” folder.  The Python file contains code for the chatbot.
+3. Download **CommentSentBot.py** from this GitHub (at https://github.com/dennisypan/Sentiment-Detection-Bot) to “C:\CommentSentimentBot2” folder.  The Python file contains code for the chatbot.
 
 4. At command prompt, issue the follow command to run the chatbot: 
 ***`python CommentSentBot.py`***
@@ -74,12 +74,12 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ### STEP 5 – Test the Slack Chatbot!
 1. Go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example).
 
-2. At any chat space, type **@Country Population** followed by “**help**” (and hit “Enter” key) to see a list of commands you can use for your “Country Population” Slack chatbot!
+2. At any chat space, type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) to see a list of commands you can use for your “Sentiment Detection” Slack chatbot!
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/5.PNG)
 
-3. Type **@Country Population** followed by “**B**” (and hit “Enter” key) to see a list of countries started with “B” in their acronyms: 
+3. Type **@Sentiment Detection Bot 1000** followed by a statement like "I love Chinese food and pizza" (and hit “Enter” key) to see the sentiment of your statement: 
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/111.PNG)
 
-4. For all other commands, type **@Country Population** followed by “**help**” (and hit “Enter” key) anytime.  Congratulation, you got a working Slack Chatbot!  Have fun talking to the chatbot you just created!
+4. Type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) anytime for commands that works for this bot.  Congratulation, you got a working Slack Chatbot!  Have fun talking to the chatbot you just created!
 
-5. To terminate the Slack chatbot you created, do “Ctrl - c” on command prompt.  If you do not close the command prompt, you can always restart your country population chatbot by issuing this command: ***`python CountryPopBot.py`***
+5. To terminate the Slack chatbot you created, do “Ctrl - c” on command prompt.  If you do not close the command prompt, you can always restart your country population chatbot by issuing this command: ***`CommentSentBot.py`***
