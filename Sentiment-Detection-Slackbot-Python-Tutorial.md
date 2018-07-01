@@ -1,11 +1,7 @@
 ### Introduction
-The goal is to create and run a "Country Population" Slack chatbot that allows you to:
-* View population of a given country
-* Find country with the largest population on this planet
-* Find country with smallest population on this planet
-* Find global average country population 
-* View a list of countries starting with a particular letter (e.g. "B")
-* See a list of commands one can use for this chatbot 
+The goal is to create and run a "Sentiment Detection" Slack chatbot that allows you to:
+* Enter "help" to see how to use this chatbot
+* Enter a statement (e.g. I love pizza), and than view the sentiment of the statement (e.g. This statement is: Positive | Score = 0.25) 
 
 
 ***
@@ -19,9 +15,9 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ***
 
 ### STEP 1 – Create Virtual Environment for Chatbot
-1. Create a folder “CountryPopBot” in C drive, open a command prompt and use this command: ***`cd C:\CountryPopBot`***
+1. Create a folder “CommentSentimentBot” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot`***
 
-2. After you are at “C:\CountryPopBot”, use the following command to create a virtual environment: ***`virtualenv CountryPopBot`***
+2. After you are at “C:\CommentSentimentBot”, use the following command to create a virtual environment: ***`virtualenv CommentSentimentBot`***
 
 3. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern. ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
 
@@ -32,7 +28,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ### STEP 2 – Create Slack App
 1. Assume you already signed in to Slack and suppose you have created a workspace called “TestSpace” (see https://get.slack.help/hc/en-us/articles/206845317-Create-a-Slack-workspace on how to create Slack workspace) at https://testspace2.slack.com (example).    
 
-2. Visit https://api.slack.com/apps/new to create a new Slack app for your chatbot.  At the popup window, use “Country Population Bot” as App Name and select “TestSpace” from the drop-down menu, and click “Create App” green button to create app. 
+2. Visit https://api.slack.com/apps/new to create a new Slack app for your chatbot.  At the popup window, use “Sentiment Detection Bot 1000” as App Name and select “TestSpace” from the drop-down menu, and click “Create App” green button to create app. 
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1z.PNG)
 
 3. After the app got created, keep the configuration page open
