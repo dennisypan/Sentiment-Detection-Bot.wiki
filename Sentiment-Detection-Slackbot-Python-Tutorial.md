@@ -61,10 +61,10 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 
 2. NOTE: For (1), if you use a Mac machine, use "export" instead of "set".  So in this case you use: ***`export SLACK_BOT_TOKEN=________________________`***
 
-3. Download **CountryPopBot.py** and **CtrPopData2016.csv** on this GitHub (find them at https://github.com/dennisypan/CountryPopBot) to “C:\CountryPopBot” folder.  The Python file contains code for the chatbot, and the CSV file contains data on country population.
+3. Download **CommentSentBot.py** from this GitHub (at https://github.com/dennisypan/Sentiment-Detection-Bot) to “C:\CommentSentimentBot” folder.  The Python file contains code for the chatbot.
 
 4. At command prompt, issue the follow command to run the chatbot: 
-***`python CountryPopBot.py`***
+***`python CommentSentBot.py`***
 
 5. If the chatbot run successfully, you should see this message on command prompt:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/4.PNG)
