@@ -40,10 +40,10 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 1. Click on “Bot Users” tab on left side panel, and click “Add a Bot User” button.
 
 2. At the resulting page, type in “Display name” and “Default username”, and click “Add Bot User” button:
-![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1zz.PNG)
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s3a.PNG)
 
 3. After this is done, click “Save Changes”
-![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1zzz.PNG)
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s3b.PNG)
 
 4. Click on “Install App” tab on left side, and click “Install App to Workspace” green button:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/2q.PNG)
