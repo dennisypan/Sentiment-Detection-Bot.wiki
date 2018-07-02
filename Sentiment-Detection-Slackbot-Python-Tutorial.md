@@ -67,7 +67,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ***`python CommentSentBot.py`***
 
 5. If the chatbot run successfully, you should see this message on command prompt:
-![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/4.PNG)
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s4.PNG)
  
 
 ***
