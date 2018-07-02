@@ -46,10 +46,10 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s3b.PNG)
 
 4. Click on “Install App” tab on left side, and click “Install App to Workspace” green button:
-![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/2q.PNG)
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s3c.PNG)
  
 5. Click “Authorize” button in the authorization page, and you enter this page with Slack tokens for the app:
-![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/3.PNG)
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/s3d.PNG)
 
 6. Copy “OAuth Access Token” and “Bot User OAuth Access Token” you see to your notepad.
 
