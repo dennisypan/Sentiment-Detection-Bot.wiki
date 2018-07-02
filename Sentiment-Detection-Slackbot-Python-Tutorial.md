@@ -82,6 +82,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 3. Type **@Sentiment Detection Bot 1000** followed by a statement like "I love Chinese food and pizza" (and hit “Enter” key) to see the sentiment of your statement: 
 ![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/5b.PNG)
 
-4. Type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) anytime for commands that works for this bot.  Congratulation, you got a working Slack Chatbot!  Have fun talking to the chatbot you just created!
+4. Type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) anytime for commands that works for this bot.  Congratulation, you got a working Slack Chatbot!  Have fun talking to the chatbot you just created!  Now you can enter many different statements, to see the sentiment of each statement, as shown below: 
+![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/6.PNG)
 
 5. To terminate the Slack chatbot you created, do “Ctrl - c” on command prompt.  If you do not close the command prompt, you can always restart your country population chatbot by issuing this command: ***`python CommentSentBot.py`***
