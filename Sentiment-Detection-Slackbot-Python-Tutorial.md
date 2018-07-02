@@ -63,10 +63,12 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 
 3. Download **CommentSentBot.py** from this GitHub (at https://github.com/dennisypan/Sentiment-Detection-Bot) to “C:\CommentSentimentBot2” folder.  The Python file contains code for the chatbot.
 
-4. At command prompt, issue the follow command to run the chatbot: 
+4. NOTE: At https://github.com/dennisypan/Sentiment-Detection-Bot, do not worry about "images" folder.  It is simply a placeholder of the screenshot images used for this wiki page.
+
+5. At command prompt, issue the follow command to run the chatbot: 
 ***`python CommentSentBot.py`***
 
-5. If the chatbot run successfully, you should see this message on command prompt:
+6. If the chatbot run successfully, you should see this message on command prompt:
 ![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/4.PNG)
  
 
