@@ -10,7 +10,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 * Have Python 3 installed
 * Have pip and virtualenv to address Python application dependencies
 * Have a free Slack account and created a workspace
-* Have "TextBlob" Python library installed, for we need "TextBlob" to run our Chatbot for this demo.
+* Have "TextBlob" Python library installed; need "TextBlob" to run our Chatbot for this demo.
 
 
 ***
