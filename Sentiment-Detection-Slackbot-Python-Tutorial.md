@@ -10,19 +10,23 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 * Have Python 3 installed
 * Have pip and virtualenv to address Python application dependencies
 * Have a free Slack account and created a workspace
-* Open command prompt, and run the command "pip3 install -U textblob" --- We need TextBlob to run our Chatbot for this demo.
+* Have "TextBlob" Python library installed, for we need "TextBlob" to run our Chatbot for this demo.
 
 
 ***
 
 ### STEP 1 – Create Virtual Environment for Chatbot
-1. Create a folder “CommentSentimentBot2” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot2`***
+1. Open command prompt 
 
-2. After you are at “C:\CommentSentimentBot2”, use the following command to create a virtual environment: ***`virtualenv CommentSentimentBot2`***
+2. In case you don't have TextBlob installed, run this command: ***'pip3 install -U textblob'***
 
-3. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern. ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
+3. Create a folder “CommentSentimentBot2” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot2`***
 
-4. After half minute wait, the virtual environment should be activated.  Now use pip3 install on the command prompt to install the “slackclient” library for your Python via the following command: ***`pip3 install slackclient`***
+4. After you are at “C:\CommentSentimentBot2”, use the following command to create a virtual environment: ***`virtualenv CommentSentimentBot2`***
+
+5. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern. ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
+
+6. After half minute wait, the virtual environment should be activated.  Now use pip3 install on the command prompt to install the “slackclient” library for your Python via the following command: ***`pip3 install slackclient`***
 
 
 ***
