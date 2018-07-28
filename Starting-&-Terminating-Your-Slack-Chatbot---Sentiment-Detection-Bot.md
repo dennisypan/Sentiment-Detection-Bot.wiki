@@ -5,7 +5,7 @@
 
 3. Run batch file, and replace "xxx" with your computer username (e.g. johndoePC): ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
 
-4. Set Slack webhook token for your bot: ***`set SLACK_BOT_TOKEN=xoxb-346926081732-391187057970-hyXXJACLtcGcSOfsTjKZYfT3`***
+4. Run the following command to set SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad): ***`set SLACK_BOT_TOKEN=________________________`***
 5. Run the chatbot: ***`python CommentSentBot.py`***
 
 .
