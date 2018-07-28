@@ -22,4 +22,4 @@
 4. Type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) anytime for commands that works for this bot.  Congratulation, you got a working Slack Chatbot!  Have fun talking to the chatbot you just created!  Now you can enter many different statements, to see the sentiment of each statement, as shown below: 
 ![](https://github.com/dennisypan/Sentiment-Detection-Bot/blob/master/images/6.PNG)
 
-5. To terminate the Slack chatbot you created, do “Ctrl - c” on command prompt.  If you do not close the command prompt, you can always restart your country population chatbot by issuing this command: ***`python CommentSentBot.py`***
+5. To terminate this Slack chatbot, do “Ctrl - c” on command prompt.  If you do not close the command prompt, you can always restart your country population chatbot by issuing this command: ***`python CommentSentBot.py`***
