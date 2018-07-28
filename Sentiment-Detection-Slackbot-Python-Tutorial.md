@@ -10,6 +10,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 * Have Python 3 installed
 * Have pip and virtualenv to address Python application dependencies
 * Have a free Slack account and created a workspace
+* Open command prompt, and run the command "pip3 install -U textblob" - Need TextBlob to run our Chatbot
 
 
 ***
