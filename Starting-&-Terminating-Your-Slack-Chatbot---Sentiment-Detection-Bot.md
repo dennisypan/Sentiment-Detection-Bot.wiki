@@ -5,7 +5,7 @@
 
 3. Run batch file, and replace "xxx" with your computer username (e.g. johndoePC): ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
 
-4. Run the following command to set SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad): ***`set SLACK_BOT_TOKEN=__________________________________`***
+4. Run the following command to set SLACK_BOT_TOKEN so your bot can communicate with Slack (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad): ***`set SLACK_BOT_TOKEN=__________________________________`***
 
 5. NOTE: For (1), if you use a Mac machine, use "export" instead of "set". So in this case you use: ***`export SLACK_BOT_TOKEN=________________________`***
 
