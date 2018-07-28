@@ -1,4 +1,4 @@
-To start your "Sentiment Dection Bot" first open command prompt, and than run the following commands in sequence:  
+### To start your "Sentiment Dection Bot" first open command prompt, and than run the following commands in sequence:  
 
 1. Go to "CommentSentimentBot2" directory: ***`cd C:\CommentSentimentBot2`***
 2. Create a virtual environment for your bot: ***`virtualenv CommentSentimentBot2`***
