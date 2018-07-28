@@ -10,7 +10,7 @@
 
 .
 .
-### After this is done:
+### Now do the following:
 1. Go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example).
 
 2. At any chat space, type **@Sentiment Detection Bot 1000** followed by “**help**” (and hit “Enter” key) to see a list of commands you can use for your “Sentiment Detection” Slack chatbot!
