@@ -7,7 +7,7 @@
 
 4. Run the following command to set SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad): ***`set SLACK_BOT_TOKEN=__________________________________`***
 
-5. NOTE: For (1), if you use a Mac machine, use "export" instead of "set". So in this case you use: ***`export SLACK_BOT_TOKEN=________________________***`
+5. NOTE: For (1), if you use a Mac machine, use "export" instead of "set". So in this case you use: ***`export SLACK_BOT_TOKEN=________________________`***
 
 6. Run the chatbot: ***`python CommentSentBot.py`***
 
