@@ -18,7 +18,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ### STEP 1 – Create Virtual Environment for Chatbot
 1. Open command prompt 
 
-2. In case you don't have TextBlob installed, run this command: ***'pip3 install -U textblob'***
+2. In case you don't have TextBlob installed, run this command: ***`pip3 install -U textblob`***
 
 3. Create a folder “CommentSentimentBot2” in C drive, open a command prompt and use this command: ***`cd C:\CommentSentimentBot2`***
 
